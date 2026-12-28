@@ -19,17 +19,21 @@ Pelancar kokpit pintar **Android Head Unit (`1024Ã—600` Topway T507 / Android 7â
 4. **Penyelarasan Versi UI:** Paparan `About`, `OTA`, dan `Sistem Launcher OEM` kini memaparkan `v1.0.9.6 (Build #100097)`.
 
 ## Paparan Skrin ACP-HUD
-| Kokpit 3D Real-Time | Mod Split-Screen |
-| :---: | :---: |
-| [screenshots/hud/01_cockpit_3d.png] | [screenshots/hud/02_split_screen.png] |
 
-| 8 Komponen Servis | Studio Tema Neon PRO |
-| :---: | :---: |
-| [screenshots/hud/03_8_servis.png] | [screenshots/hud/04_studio_tema_neon.png] |
-
-| Latar Malam 3D | App Drawer Tapak 3D |
-| :---: | :---: |
-| [screenshots/hud/05_latar_malam_3d.png] | [screenshots/hud/06_app_drawer_3d.png] |
+<table>
+  <tr>
+    <td align="center"><b>Kokpit 3D Real-Time</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/01_cockpit_3d.png" width="420" alt="Kokpit 3D"></td>
+    <td align="center"><b>Mod Split-Screen</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/02_split_screen.png" width="420" alt="Split Screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>8 Komponen Servis</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/03_8_servis.png" width="420" alt="8 Servis"></td>
+    <td align="center"><b>Studio Tema Neon PRO</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/04_studio_tema_neon.png" width="420" alt="Studio Tema"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Latar Malam 3D</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/05_latar_malam_3d.png" width="420" alt="Latar Malam"></td>
+    <td align="center"><b>App Drawer Tapak 3D</b><br><img src="https://raw.githubusercontent.com/autocarepro/acp-releases/main/screenshots/hud/06_app_drawer_3d.png" width="420" alt="App Drawer 3D"></td>
+  </tr>
+</table>
 
 ## Muat Turun APK Rasmi
 - **[Muat Turun Versi Terkini (Releases)](https://github.com/autocarepro/acp-releases/releases/latest)**
